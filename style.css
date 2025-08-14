@@ -1,0 +1,516 @@
+@import url('https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+:root{
+    --green: green;
+    --black:#130f40;
+    --light-color:#666;
+
+    --box-shadow: 0  .5rem 1.5rem rgba(0,0,0,.1);
+    --border: 2rem solid rgba(0,0,0.1);
+    --outline: .1rem solid rgba(0,0,0.1);
+
+}
+
+
+
+
+
+* {
+    font-family: "Zilla Slab", serif;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    outline:none;
+    border:none;
+    text-decoration:none;
+    text-transform:capitalize;
+    transition:all .2s linear;
+}
+
+html{
+    font-size:62.5%;
+    overflow-x:hidden;
+    scroll-padding:smooth;
+    scroll-padding-top: 7rem;
+
+}
+
+body{
+    background: #eee;
+}
+
+section {
+    padding : 2rem 9%;
+}
+.heading {
+    text-align: center;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+    font-size: 3.5rem;
+    color: var(--black);
+}
+
+.heading span {
+    background:var(--green) ;
+    color: #fff;
+
+    display : inline-block;
+    padding: .5rem 3rem;
+    clip-path:polygon(100% 0, 93% 50%, 100% 99%, 0% 100%, 7% 50%, 0% 0% );
+}
+
+
+.btn {
+    border: .2rem  solid var(--black);
+    margin-top: 1rem;
+    display: inline-block;
+    padding: .8reem 3rem;
+    font-size: 1.7rem; 
+    border-radius: 0.2rem;
+    color: var(--black);
+    cursor: pointer;
+    background: green;
+
+
+}
+
+.btn:hover {
+   background: var(--green); 
+   color: #fff;
+}
+
+.header
+{
+    
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:2rem 9%;
+
+    background: #fff;
+    box-shadow:var(--box-shadow);
+
+}
+
+.header .logo 
+{
+    font-size: 2.5rem;
+    font-weight:bolder;
+    color:var(--green);
+    
+    
+}
+
+.header .logo i {
+
+    color:red;
+}
+
+.header .navbar a 
+{
+    font-size:1.7rem;
+    margin:0  1rem;
+    color:var(--black);
+}
+
+.header .navbar a:hover {
+    color:var(--green);
+}
+
+.header  .icons div
+{
+    border : 0px solid;
+    height: 4.5rem;
+    width: 4.5rem;
+    line-height: 4.5rem;
+    border-radius :1rem;
+    background-color: #eee;
+    color: var(--black);
+    font-size: 2rem;
+    margin-right: 0.3rem;
+    text-align: center;
+    cursor : pointer;
+}
+
+.header .icons div:hover{
+    background-color: var(--green);
+}
+
+#menu-btn
+{
+  display:none;
+}
+
+.header .search-form{
+    border:0px solid;
+    position: absolute;
+    top:110%;
+    right:-100%;
+    width:50rem;
+    height:5rem;
+    background: #fff;
+    border-radius:0.5rem;
+    overflow: hidden;
+    display:flex;
+    align-items:center;
+    box-shadow: var(--box-shadow);
+}
+
+.header .search-form.active
+{
+  right:2rem;
+  transition:0.1s linear;
+}
+
+.header .search-form input {
+    height:100%;
+    width:100%;
+    background:none;
+    text-size-adjust:1.6rem;
+    color:var(--black);
+    padding:0 1.5rem;
+
+
+}
+
+.header .search-form label{
+   font-size: 2.2rem ;
+   padding-right:1.5rem;
+   color:var(--black);
+   cursor:pointer;
+}
+
+.header .search-form label:hover{
+    color:var(--green);
+
+}
+
+.header .shopping-cart
+{
+    border: 1px solid;
+    position: absolute;
+    top: 110%;
+    right: -110%;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: var(--box-shadow);
+    width: 30REM;
+    BACKGROUND : #FFF;
+
+}
+.header .shopping-cart.active
+{
+   right : 2rem;
+   transition: .4s linear;
+}
+
+.header .shopping-cart .box
+{
+    border: 0px solid blue;
+    display : flex;
+    align-items: center;
+    column-gap:1rem;
+    position: relative;
+    margin : 1rem 0;
+}
+
+.header .shopping-cart .box img{
+    height:10rem;
+}
+
+.header .shopping-cart .box .fa-trash
+{
+    font-size: 2rem;
+    position:absolute;
+    top: 50%;
+    right: 2rem;
+    cursor : pointer;
+    color: var(--ligth-color);
+    transform: translateY(-50%);
+}
+
+.header .shopping-cart .box .fa-trash:hover 
+{
+    color : var(--green);
+}
+
+.header .shopping-cart .box .content h3
+{
+    color: var(--black);
+    font-size: 1.6rem;
+    
+}
+
+.header .shopping-cart .box .content .quantity
+{
+    padding-left: 1rem;
+}
+
+.header .shopping-cart .total {
+    font-size: 2.5rem;
+    padding : 1rem 0;
+    text-align:center;
+    color: var(--black);
+}
+
+.header .shopping-cart .btn{
+
+    display: flex;
+    text-align: center;
+    margin: 1rem 0;
+
+}
+
+.header .login-form{
+    border : 0px solid;
+    position: absolute;
+    width : 30rem;
+    top: 110%;
+    right : -110%;
+    box-shadow: var(--box-shadow);
+    padding : 2rem;
+    border-radius : .5rem;
+    background: #fff;
+    text-align : center;
+}
+
+.header .login-form.active
+{
+    right : 2rem;
+    transition: .4s linear;
+}
+.header .login-form h3 {
+    font-size : 2.5rem;
+    text-transform: uppercase;
+    color: var(--black);
+}
+
+.header .login-form .box {
+    width: 100%;
+    border : 0px solid;
+    margin : .7rem 0;
+    background : #eee;
+    border-radius: .5rem;
+    padding : 1rem;
+    font-size: 1.6rem;
+    color : var(--black);
+    text-transform: none;
+
+}
+
+.header .login-form p{
+    font-size : 1.4rem;
+    padding : .5rem 0;
+    color: var(--light-color);
+}
+
+.header .login-form p a{
+    font-size: 1.4rem;
+    padding : .5rem 0;
+    color: var(--green);
+    text-decoration:underline ;
+}
+
+
+.home {
+    border: 0px solid;
+    display:flex;
+    justify-content: center;
+    background: url(../imag/gay.jpg) no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 17rem;
+    padding-bottom: 5rem;
+}
+
+.home .content 
+{
+    border : 0px solid;
+    text-align: center;
+    width : 50rem;
+}
+
+.header .content h1
+{
+    color : var(--black);
+    font-size: 3rem;
+}
+
+.header .content h1 span
+{
+    color : var(--green);
+    font-size: 3rem;
+}
+
+.header .content p
+{
+    color : var(--light-color);
+    font-size: 2rem;
+    padding: 1rem 0;
+    line-height: 1.8;
+
+}
+
+
+.features .box-container 
+{
+    border: 0px solid;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(30rem,1fr));
+    gap: 1.5rem;
+    
+
+}
+
+.features .box-container .box 
+{
+    border : 0px solid red;
+    padding: 3rem 2rem;
+    background: #fff;
+    outline : var(--outline);
+    outline-offset: -1rem;
+    text-align: center;
+    box-shadow: var(--box-shadow);
+}
+
+.features .box-container .box:hover
+{
+   box-shadow : 1px 1px 10px 4px var(--green);
+}
+
+.features .box-container .box h3 
+{
+   font-size: 2.5rem;
+   line-height: 1.8; 
+   color: var(--black);
+}
+
+.features .box-container .box p
+{
+   font-size: 1.5rem;
+   line-height: 1.8; 
+   color: var(--light-color);
+   padding-bottom: 1rem 0;
+}
+/*  products */
+.products .product-slider
+{
+    border : 0px solid;
+    padding : 1rem;
+}
+
+.products .product-slider:first-child
+{
+    margin-bottom: 2rem;
+}
+
+.products .product-slider .box
+{
+    border : 0px solid red;
+    background : #fff;
+    border-radius : .5rem;
+    text-align: center;
+    padding: 3rem 2rem;
+    outline-offset:-1rem;
+    outline: var(--outline);
+    box-shadow: var(--box-shadow);
+    transition: .2s linear;
+}
+
+.products .product-slider .box:hover
+{
+    box-shadow : 1px 1px 10px 4px var(--green);   
+}
+
+.products .product-slider .box img 
+{
+    height: 15rem;
+
+}
+
+.products .product-slider .box  h1 {
+    font-size: 2.5rem;
+    color: var(--black);
+}
+
+.products .product-slider .box .price{
+    font-size: 2rem;
+    color: var(--light-color);
+    padding: .5rem 0;
+
+}
+
+.products .product-slider .box .stars i {
+   font-size: 1.7rem;
+   color: orange;
+   padding: .5rem 0;
+}
+
+.btn1 {
+    border: .2rem  solid var(--black);
+    margin-top: 1rem;
+    display: inline-block;
+    padding: .8reem 3rem;
+    font-size: 1.7rem; 
+    border-radius: 0.2rem;
+    color: var(--black);
+    cursor: pointer;
+    background: green;
+
+
+}
+
+.btn1:hover {
+   background: var(--green); 
+   color: #fff;
+}
+
+.section {
+    padding : -2rem;
+}
+
+
+.symb a {
+    font-size: 5rem;
+}
+
+
+
+input[type=text], select, textarea {
+    width: 100%; /* Full width */
+    padding: 12px; /* Some padding */ 
+    border: 1px solid #ccc; /* Gray border */
+    border-radius: 4px; /* Rounded borders */
+    box-sizing: border-box; /* Make sure that padding and width stays in place */
+    margin-top: 6px; /* Add a top margin */
+    margin-bottom: 16px; /* Bottom margin */
+    resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+  }
+  
+  /* Style the submit button with a specific background color etc */
+  input[type=submit] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  /* When moving the mouse over the submit button, add a darker green color */
+  input[type=submit]:hover {
+    background-color: #45a049;
+  }
+  
+  /* Add a background color and some padding around the form */
+  .container {
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+  }
+
+

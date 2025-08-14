@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Website B17</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link
+  
+
+
+    <link rel="stylesheet" href="style.css" />
+
+   <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+
+  
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo"><i class="fa fa-medkit" aria-hidden="true"></i> ಮೆಡಿಕಲ್ ಸ್ಟೋರ್</a>
+
+    <nav class="navbar">
+    <a href="#home">home</a>
+    <a href="#features">features</a>
+    <!--<a href="#categories">categories</a>-->
+    <a href="#products">product</a>
+    <a href="search.html">Search</a>
+    <a href="#Contact">Contact Us</a>
+    
+    
+    </nav>
+
+    <div class="icons">
+      <div class="fa fa-bars" id="menu-btn"></div>
+      <div class="fa fa-search" id="search-btn"></div>
+      <div class="fa fa-shopping-cart" id="cart-btn"></div>
+      <div class="fa fa-user" id="login-btn"></div>
+
+    </div>
+
+    <form class="search-form">
+      <input type="search" id="search-box"  placeholder="search here">
+
+      <label for="search-box" class="fa fa-search"></label>
+    </form>
+    <div class="shopping-cart">
+      <div class="box">
+        <i class="fa fa-trash"></i>
+        <img src="imag/para.jpg" height="100px" width="100px">
+        <div class="content">
+          <h3>Paracetamol</h3>
+          <span class="Price">&#8377; 50/-</span>
+          <span class="quantity">Qty : 10</span>
+        </div>
+      </div>
+
+      <div class="box">
+        <i class="fa fa-trash"></i>
+        <img src="imag/che.jpg" height="100px" width="100px">
+        <div class="content">
+          <h3>Cheston Cold</h3>
+          <span class="Price">&#8377; 80/-</span>
+          <span class="quantity">Qty : 13</span>
+        </div>
+      </div>
+
+
+      <div class="box">
+        <i class="fa fa-trash"></i>
+        <img src="imag/th.jpeg" height="100px" width="100px">
+        <div class="content">
+          <h3>b-complex</h3>
+          <span class="Price">&#8377; 60/-</span>
+          <span class="quantity">Qty : 8</span>
+        </div>
+      </div>
+      <div class="total">Total : &#8377; 190/- </div>
+      <a href="#" class="btn">Checkout</a>
+    </div>
+
+    
+
+    <form action="#" class="login-form">
+      <h3>login now</h3>
+      <input type="email" placeholder="enter your email" class="box">
+      <input type="password" placeholder="enter your password" class="box">
+      <p>Forget Your Password <a href='#' >Click Here</a></p>
+      <p>Not Have Account <a href='#' >Create Now</a></p>
+      <input type="submit" value="Login Now" class="btn">
+    </form>
+
+
+</header>
+
+
+<section class="home " id="home" >
+    <div class="content">
+      <h1><b>"Your</b>&nbsp; <b>Trusted</b> &nbsp;<b>Partner</b>&nbsp; <b>in </b>   &nbsp;&nbsp;<span><b>Health</b></span> &nbsp;&nbsp;<b>and</b> &nbsp;<b>Wellness"</b></h1>
+      <br>
+      <p>Welcome to ಮೆಡಿಕಲ್ ಸ್ಟೋರ್, your reliable source for quality medicines and health solutions.
+         We are dedicated to making healthcare simple, accessible, and trustworthy for everyone. 
+         Our mission is to help you find the right medicines with ease and confidence. This website is 
+         thoughtfully designed and developed by Siddannagouda, Vishwa, and Shriva, blending technology with care. Thank you for choosing us
+          to support your health and wellness journey!</p>
+
+      <a href="#products" class="btn" >Shop now</a>
+    </div>
+</section>
+
+<section class="features" id="features">
+  <h1 class="heading"> our <span>Features</span> </h1>
+
+  <div class="box-container">
+     <div class="box">
+      <img src="imag/deli.jpg" height="234px" width="234px ">
+      <h3>Medicine App Door Step</h3>
+      <p>Get your medicines delivered to your doorstep with ease and reliability</p>
+
+      <a href="#" class="btn">read more</a>
+     </div>
+
+     <div class="box">
+      <img src="imag/OIP.jpeg">
+      <h3>Free Delivery</h3>
+      <p>Get your medicines delivered to your doorstep with ease and reliability</p>
+
+      <a href="#" class="btn">read more</a>
+     </div>
+
+     <div class="box">
+      <img src="imag/pay.jpg" height="234px" width="234px">
+      <h3>Pay Easy</h3>
+      <p>Get your medicines delivered to your doorstep with ease and reliability</p>
+
+      <a href="#" class="btn">read more</a>
+     </div>
+  </div>
+
+</section>
+
+<!--our products ----->
+<section class="products"   id="products">
+     <h1 class="heading"> our <span>Medicines</span></h1>
+     <div class="swiper product-slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide box">
+          <img src="imag/para.jpg">
+          <h1>Paracetamol</h1>
+          <div class="price">&#8377; 50/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+        <div class="swiper-slide box">
+          <img src="imag/che.jpg">
+          <h1>Cheston Cold</h1>
+          <div class="price">&#8377; 60/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+
+        <div class="swiper-slide box">
+          <img src="imag/th.jpeg">
+          <h1>B-Complex</h1>
+          <div class="price">&#8377; 80/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+        <div class="swiper-slide box">
+          <img src="imag/Nicotex.png">
+          <h1>Nicotex</h1>
+          <div class="price">&#8377; 12.99/--15.99/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+
+      </div>
+     </div>
+
+
+     <div class="swiper product-slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide box">
+          <img src="imag/B-Protein Chocolate.png">
+          <h1>B-Protein Chocolate</h1>
+          <div class="price">&#8377; 12.99/--15.99/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+        <div class="swiper-slide box">
+          <img src="imag/Orange ORS.png">
+          <h1>Orange ORS</h1>
+          <div class="price">&#8377; 12.99/--15.99/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+
+        <div class="swiper-slide box">
+          <img src="imag/Ketomac Shampoo.png">
+          <h1>Ketomac Shampoo</h1>
+          <div class="price">&#8377; 12.99/--15.99/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+        <div class="swiper-slide box">
+          <img src="imag/Red.png">
+          <h1>Dabur Red Paste </h1>
+          <div class="price">&#8377; 12.99/--15.99/-</div>
+          <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+          </div>
+          <a href="" class="btn1">add to cart</a>
+        </div>
+
+
+      </div>
+     </div>
+</section>
+
+
+<Section class="contact"   id="contact" >
+  <h1 class="heading"> <span>Conatct Us 🕾</span></h1>
+  <div class="container">
+    <form action="#Home">
+  
+      <label for="fname">First Name</label>
+      <input type="text" id="fname" name="firstname" placeholder="Your name..">
+  
+      <label for="lname">Last Name</label>
+      <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+  
+      <!--<label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="australia">India</option>
+        <option value="australia">Australia</option>
+        <option value="canada">Canada</option>
+        <option value="usa">USA</option>
+      </select>-->
+
+      <div class="symb">
+        <h1>Connect with us </h1>
+      <a href="https://www.instagram.com/siddannagouda_police_patil/profilecard/?igsh=MWxyNGtpejB0aWJ0OQ==" ><i class="fa fa-instagram"></i></a>
+      <a href="https://wa.me/qr/DUHASDMMYBT4I1" ><i class="fa fa-whatsapp"></i></a>
+    </div>
+  
+      <label for="subject">Subject</label>
+      <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+      <input type="submit" value="Submit">
+  
+    </form>
+  </div>
+
+  
+  
+
+</Section>
+
+
+
+
+
+
+
+
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>  
+  
+</body>
+</html>
